@@ -35,3 +35,23 @@ It is important to enable the host GPU and prefer an Intel processor.
 In addition to this you may want to generate some SD card space to enable download of books in app.
 
 ![AVD setup](http://i.imgur.com/whk1MuT.png?1)
+
+###Ruby setup
+------------------
+Having installed ruby you may find that you need to install a few basic programs to get off the ground.
+
+```
+gem install bundler
+gem install calabash-android
+```
+
+####Optional
+
+On OS-X gems will default to being saved in root owned location.
+It is possible to create a custom gem location and point ruby gems to use that.
+```
+mkdir -p ~/.gems
+export GEM_HOME="$HOME/.gems"
+export GEM_PATH="$GEM_HOME:/var/lib/ruby/gems/1.8"
+```
+
