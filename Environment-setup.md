@@ -1,3 +1,5 @@
+###Initial setup
+
 Run the following shell commands to get the basic setup required
 
 ```
@@ -10,10 +12,14 @@ brew doctor
 ``` 
 brew install android-sdk
 ```
-Optional
+####Optional
 ```
 brew install rbenv rbenv-gem-rehash ruby-build
 rbenv install 2.1.2
 rbenv global 2.1.2
 rbenv rehash
 ```
+
+###Android SDK Setup
+
+![Example of android sdk](http://i.imgur.com/SG7N69s.png?1)
