@@ -10,6 +10,11 @@ gem install bundler
 
 On OS-X gems will default to being saved in root owned location.
 It is possible to create a custom gem location and point ruby gems to use that.
+
+```
+bundle install gem_name --path /custom location
+```
+Or you can set all gems to a particular directory
 ```
 mkdir -p ~/.gems
 export GEM_HOME="$HOME/.gems"
