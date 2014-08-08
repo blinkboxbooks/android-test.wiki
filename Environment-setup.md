@@ -26,4 +26,5 @@ It is important to make sure that before installing and AVD's you have the intel
 ![Example of android sdk](http://i.imgur.com/SG7N69s.png?1)
 
 Also install HAXM support.
+
 ![HAXM support picture](http://i.imgur.com/nSlNPTh.png?1)
