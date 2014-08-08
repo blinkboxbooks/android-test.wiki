@@ -17,7 +17,7 @@ export GEM_HOME="$HOME/.gems"
 export GEM_PATH="$GEM_HOME:/var/lib/ruby/gems/1.8"
 ```
 
-###Initial setup
+###Brew setup
 --------------
 Run the following shell commands to get the basic setup required
 
