@@ -12,7 +12,7 @@ brew doctor
 ``` 
 brew install android-sdk
 ```
-####Optional
+####_Optional_
 ```
 brew install rbenv rbenv-gem-rehash ruby-build
 rbenv install 2.1.2
@@ -45,7 +45,7 @@ gem install bundler
 gem install calabash-android
 ```
 
-####Optional
+####_Optional_
 
 On OS-X gems will default to being saved in root owned location.
 It is possible to create a custom gem location and point ruby gems to use that.
