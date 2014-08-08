@@ -57,6 +57,10 @@ Also install HAXM support.
 
 ###Android AVD Setup
 ------------------
+Find AVD's available here..
+
+![AVD location](http://i.imgur.com/03qqYCh.png?1)
+
 It is important to enable the host GPU and prefer an Intel processor.
 In addition to this you may want to generate some SD card space to enable download of books in app.
 
