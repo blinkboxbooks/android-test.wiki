@@ -4,7 +4,6 @@ Having installed ruby you may find that you need to install a few basic programs
 
 ```
 gem install bundler
-gem install calabash-android
 ```
 
 ####_Optional_
