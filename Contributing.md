@@ -10,7 +10,7 @@
 **Do not do any further work on the branch currently in Pull Request for review**
 
 ###If pull request was successfully merged
-- Destroy remote feature branch => `git push origin :lib_updates`
+- (Optional) Destroy feature branch => `git branch -d lib_updates && git push origin :lib_updates`
 - Confirm you are on your master branch => `git checkout master`
 - Add remote for upstream => `git remote add upstream git@git.mobcastdev.com:TEST/android-test.git`
 - Merge upstream changes into master => `git merge upstream/master`
