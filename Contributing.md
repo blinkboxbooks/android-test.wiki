@@ -15,3 +15,7 @@
 - Add remote for upstream => `git remote add upstream git@git.mobcastdev.com:TEST/android-test.git`
 - Merge upstream changes into master => `git merge upstream/master`
   - resolve any conflicts and commit those into your local master repo.
+
+###If changes need to be made
+- Switch to your feature branch => `git checkout lib_updates`
+- Make changes and follow previous steps for upload into remote branch
