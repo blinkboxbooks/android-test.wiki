@@ -7,4 +7,4 @@
  - Create pull request with git web gui
  - Change local branch to either master or another feature branch => `git checkout master`
 
-#Do not do any further work on the branch currently in Pull Request for review
+**Do not do any further work on the branch currently in Pull Request for review**
