@@ -1,0 +1,6 @@
+ - Fork this repo
+ - Clone your fork of this repo => `git clone git@git.mobcastdev.com:$YOUR_USER_NAME/android-test.git`
+ - Create and checkout a new branch for feature work => `git branch lib_updates && git checkout lib_updates`
+ - Do work and change/create code as required
+ - Save and upload branch => `git add --all && git commit -m "working on new features"`
+ - 
