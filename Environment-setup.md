@@ -4,7 +4,6 @@ Having installed ruby you may find that you need to install a few basic programs
 
 ```
 gem install bundler
-bundle install
 ```
 
 ####_Optional_
