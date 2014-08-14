@@ -4,6 +4,7 @@ Having installed ruby you may find that you need to install a few basic programs
 
 ```
 gem install bundler
+bundle install
 ```
 
 ####_Optional_
@@ -75,5 +76,10 @@ For avd's to install APK's that have been created by developers in debug mode or
 To do this; generate a keystore.
 
 ```
-keytool -genkey -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey -keypass android -dname "CN=Android Debug,O=Android,C=US"
+keytool -genkey -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 ```
+
+###Summary generic calabash-android set up
+------------------
+A good generic set up steps needed for android-calabash to work with your apk can be found here: 
+[environment-setup-for-calabash-testing](http://gregeng.github.io/blog/2014/03/10/environment-setup-for-calabash-testing/)
