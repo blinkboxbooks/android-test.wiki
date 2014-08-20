@@ -9,3 +9,6 @@ Problem: `$ANDROID_HOME not set`
 Solution: `echo "export ANDROID_HOME=/path/to/android/sdk" >> ~/.bash_profile`
 
 ------------------
+
+Problem: Fail to initialise 
+Solution: uninstall the app, and run $rake
