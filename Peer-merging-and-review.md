@@ -14,7 +14,7 @@ Merging in github is best done by a consensus of peers.
 #PR Initial comment by @agamit. By default REQUIRED_REVIEW_VOTES:3
 ALA-001 to fix broken feature and adds new functionality.
 
-REQUIRED_REVIEW_VOTES:3 #optional
+REQUIRED_REVIEW_VOTES:3
 ```
 
 - When a reviewer notices that the pull request has been raised they can leave a vote comment if they are happy with it.
