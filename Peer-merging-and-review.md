@@ -1,5 +1,3 @@
-#git_peer_merge
-
 ```
 Merging in github is best done by a consensus of peers.
   - Greater visibility
