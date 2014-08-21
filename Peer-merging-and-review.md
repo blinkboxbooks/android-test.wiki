@@ -11,7 +11,7 @@ Merging in github is best done by a consensus of peers.
 - A pull request is opened and the contributor writes an opening comment stating the requirement level (It could be agreed upon beforehand).
 
 ```
-#PR Initial comment by @agamit. By default REQUIRED_REVIEW_VOTES:3
+#PR Initial comment by @agamit. By default REQUIRED_REVIEW_VOTES=3
 ALA-001 to fix broken feature and adds new functionality.
 
 REQUIRED_REVIEW_VOTES:3
