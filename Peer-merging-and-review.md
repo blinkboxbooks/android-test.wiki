@@ -25,10 +25,8 @@ Hi Ankur, a nice solution for this problem
 
 LGTM:1 (Developer)  
 ```
-We see that a developer here has cast his 1 vote at the end of his comment
-```
+We see that a developer here has cast his 1 vote at the end of his comment:
 LGTM:1 (Developer)  
-```
 
 - At this point we still require `2` more votes so need to wait for either 1 senior developer or two peer developers.
 
