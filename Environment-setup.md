@@ -58,6 +58,9 @@ Also install HAXM support.
 
 ###Android AVD Setup
 ------------------
+
+Note: [Genymotion](http://www.genymotion.com) is an alternative to the native emulator.
+
 Find AVD's available here..
 
 ![AVD location](http://i.imgur.com/03qqYCh.png?1)
