@@ -86,3 +86,10 @@ keytool -genkey -v -keystore ~/.android/debug.keystore -alias androiddebugkey -s
 ------------------
 A good generic set up steps needed for android-calabash to work with your apk can be found here: 
 [environment-setup-for-calabash-testing](http://gregeng.github.io/blog/2014/03/10/environment-setup-for-calabash-testing/)
+
+###Additional setup
+-------------------
+
+Please find the [README](https://git.mobcastdev.com/TEST/android-test/blob/master/README.md) available that covers basic rake usage.
+
+For additional commands run `rake -T` in the project directory.
