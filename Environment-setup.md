@@ -90,6 +90,6 @@ A good generic set up steps needed for android-calabash to work with your apk ca
 ###Additional setup
 -------------------
 
-Please find the [README](https://git.mobcastdev.com/TEST/android-test/blob/master/README.md) available that covers basic rake usage.
+Please find the [README](https://git.mobcastdev.com/TEST/android-test/blob/master/README.md) available that covers basic project usage.
 
 For additional commands run `rake -T` in the project directory.
