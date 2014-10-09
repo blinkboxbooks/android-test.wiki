@@ -15,7 +15,7 @@ echo "export ANDROID_HOME=/path/to/android/sdk" >> ~/.bash_profile
 ```
 ------------------
 
-Problem: Calabash fails to sign APK
+Problem: `Calabash fails to sign APK`
 ```
 calabash-android-0.5.1/lib/calabash-android/java_keystore.rb:27:in `sign_apk': Could not sign app: /var/folders/rd/drphbmrj31j23m0r383gtccd1nq2t1/T/d20140813-8649-mwulew/unsigned.apk (RuntimeError)
 ```
