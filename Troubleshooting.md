@@ -28,6 +28,6 @@ rake android:resign
 ```
 
 ------------------
-Problem: Fail to initialise 
+Problem: `Fail to initialise`
 
 Solution: uninstall the app, and run $rake
