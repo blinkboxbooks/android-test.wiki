@@ -16,13 +16,13 @@ Loading blinkbox Books support code...
 irb(main):001:0> include PageObjectModel
 Object < BasicObject
 
-irb(main):004:0> anonymous_library_page.displayed?
+irb(main):002:0> anonymous_library_page.displayed?
 true
 
-irb(main):005:0> anonymous_library_page.open_
+irb(main):003:0> anonymous_library_page.open_
 anonymous_library_page.open_drawer_menu      anonymous_library_page.open_first_book       anonymous_library_page.open_menu_and_signin  anonymous_library_page.open_timeout
 anonymous_library_page.open_entry            anonymous_library_page.open_menu             anonymous_library_page.open_option_button    anonymous_library_page.open_timeout=
 
-irb(main):005:0> anonymous_library_page.open_menu
+irb(main):003:0> anonymous_library_page.open_menu
 D, [2014-10-12T22:42:00.868439 #12083] DEBUG -- : Delegating method call #tap_when_element_exists({:timeout=>5}) for selector "* id:'togglebutton_home'" to calabash
 ```
