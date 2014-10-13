@@ -37,9 +37,7 @@ The best inspector [we have found](http://jira.blinkbox.local/confluence/display
 
 See [appium.io](http://appium.io) for more details.
 
-[[ https://monosnap.com/image/qlnj7gPd0T7WoVLf7Fa8FbQgSvFEKP.png | height = 100px ]]
-
-![Step 1](https://monosnap.com/image/qlnj7gPd0T7WoVLf7Fa8FbQgSvFEKP.png)
+[[ https://monosnap.com/image/qlnj7gPd0T7WoVLf7Fa8FbQgSvFEKP.png | height = 500px ]]
 
 ![Step 2](https://monosnap.com/image/m7F2QPRzGjU5kQ9AwoMjxrRvW9vFkZ.png)
 
