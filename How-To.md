@@ -30,3 +30,15 @@ anonymous_library_page.open_entry            anonymous_library_page.open_menu   
 irb(main):003:0> anonymous_library_page.open_menu
 D, [2014-10-12T22:42:00.868439 #12083] DEBUG -- : Delegating method call #tap_when_element_exists({:timeout=>5}) for selector "* id:'togglebutton_home'" to calabash
 ```
+
+### Explorer AUT UI with a visual inspector
+
+The best inspector [we have found](http://jira.blinkbox.local/confluence/display/TEST/Automation+UI+Inspector+appraisals) is Appium UI inspector. Although we're not using appium for automation, we can install it locally and use its UI inspector to explore our android and ios apps.
+
+See [appium.io](http://appium.io) for more details.
+
+![Step 1](https://monosnap.com/image/qlnj7gPd0T7WoVLf7Fa8FbQgSvFEKP.png =100x)
+
+![Step 2](https://monosnap.com/image/m7F2QPRzGjU5kQ9AwoMjxrRvW9vFkZ.png)
+
+![Step 3](https://monosnap.com/image/7m6awaZvsVbjHCwmECq3J0WVyOEOve.png)
