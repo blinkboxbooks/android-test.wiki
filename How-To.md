@@ -2,6 +2,8 @@
 
 The best tutorial / cookbook we know is located at [xamarin developer portal](http://developer.xamarin.com/guides/testcloud/calabash/introduction-to-calabash/)
 
+Google groups for [calabash-android](https://groups.google.com/forum/#!topic/calabash-android) and [calabash-ios](https://groups.google.com/forum/#!searchin/calabash-ios) is a good entry point into the calabash open source community. You can join, look for questions and topics, or ask your own question.
+
 ### Run calabash-android tests in RubyMine
 
 See [this answered at Stackoverflow](http://stackoverflow.com/questions/19392164/running-calabash-android-from-rubymine)
